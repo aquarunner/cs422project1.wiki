@@ -1,12 +1,12 @@
-= Design Notes = 
+# Design Notes
 
-=== Introduction ===
+### Introduction 
 
 Project 1 for this course was modified as an honor's activity extension to include database backend support, and to be designed for dimensions approximating a handheld such as the iPhone.
 
 ----
 
-=== Dimensions ===
+### Dimensions 
 
 Apple's web page on [http://www.apple.com/iphone/specs.html iPhone specs] actually lists 960-by-640-pixel resolution at 326 ppi.  I experimented with this and multiple dimensions, ultimately finding that the best fit for desktop development came from the Qt Declarative example files, with width and height 360 by 640.  In the end I was pleased to find that the implementation adequately supported all of the dimensions when the canvas is resized.  Screen shots below.
 
@@ -24,7 +24,7 @@ http://cs422project1.googlecode.com/files/Clipboard06.png
 
 ----
 
-=== Color Scheme ===
+### Color Scheme 
 
 Additionally I tasked myself with finding a color scheme that is functionally useful.  To accomplish this I applied color only where there needs to be contrast to separate the element from the others around it.  This mostly includes buttons amongst other buttons, buttons of different types intermingling, and buttons with non-button elements like labels.
 
@@ -46,7 +46,7 @@ http://cs422project1.googlecode.com/files/Clipboard13.png
 
 ----
 
-=== SQLite Support ===
+### SQLite Support 
 
 To implement database backend support, I created a library called Database Integration (DBI) which corresponds to the DBIntegration.qml file.  All SQL statements are located here, and are integrated into QML through the use of JavaScript.
 
@@ -66,7 +66,7 @@ http://cs422project1.googlecode.com/files/Clipboard14.png
 
 ----
 
-=== Additional Features ===
+### Additional Features 
 
 As noted above the Currencies table in the database provides exchange rates.  These rates are based on conversion from United States Dollar as of 4-21-2012 9:45am, which is when I gathered the data.  A commercial deployment of the vendor application would be able to import and display real time currency rates with ease.  
 
@@ -74,7 +74,7 @@ I also took advantage of the QML Loader element in order to facilitate multiling
 
 ----
 
-=== References ===
+### References 
 
 Free icons 
 http://www.findicons.com
