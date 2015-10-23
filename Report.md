@@ -99,4 +99,5 @@ http://doc.qt.nokia.com/4.7-snapshot/qdeclarativeglobalobject.html#database-api
 
 SQLite Browser
 http://sqlitebrowser.sourceforge.net/
+
 ----
